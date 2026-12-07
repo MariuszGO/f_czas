@@ -1,0 +1,24 @@
+<main>
+  <header>
+    <h1>Funkcje czasowe</h1>
+    <p>Jednorazowe opóźnienie i cykliczne wykonywanie kodu.</p>
+  </header>
+
+  <section>
+    <h2>setTimeout()</h2>
+    <p>Zmiana napisu po 2 sekundach.</p>
+    <div>{{ napis() }}</div>
+    <button (click)="zmienNapis()">Zmień napis</button>
+  </section>
+
+  <section>
+    <h2>setInterval()</h2>
+    <p>Licznik zwiększany co sekundę.</p>
+    <div>{{ sekundy() }} s</div>
+    <div>
+      <button (click)="start()" [disabled]="dziala()">Start</button>
+      <button (click)="stop()" [disabled]="!dziala()">Stop</button>
+      <button (click)="reset()">Reset</button>
+    </div>
+  </section>
+</main>
